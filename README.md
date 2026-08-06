@@ -17,12 +17,12 @@ The objective is to reduce unnecessary water usage while maintaining optimal soi
 
 ## Key Features
 
-- Machine learning-based irrigation prediction
-- Environmental data analysis
+- Irrigation prediction using the Random Forest algorithm
 - Data preprocessing and feature engineering
-- Predictive model evaluation
-- Performance visualization
-- Decision support for irrigation management
+- Exploratory data analysis
+- Model training and evaluation
+- Feature importance analysis
+- Prediction visualization
 
 ---
 
@@ -34,7 +34,11 @@ The objective is to reduce unnecessary water usage while maintaining optimal soi
 
 ### Machine Learning
 
+- Random Forest
 - Scikit-learn
+
+### Data Analysis
+
 - Pandas
 - NumPy
 
@@ -52,9 +56,9 @@ The objective is to reduce unnecessary water usage while maintaining optimal soi
 ## Machine Learning Workflow
 
 1. Data collection
-2. Data preprocessing
-3. Feature selection
-4. Model training
+2. Data cleaning and preprocessing
+3. Feature engineering
+4. Model training using Random Forest
 5. Model evaluation
 6. Irrigation prediction
 
@@ -63,13 +67,13 @@ The objective is to reduce unnecessary water usage while maintaining optimal soi
 ## Skills Demonstrated
 
 - Machine Learning
+- Random Forest
 - Data Preprocessing
-- Data Analysis
 - Feature Engineering
-- Model Evaluation
-- Python Programming
+- Predictive Analytics
 - Data Visualization
-- Problem Solving
+- Python Programming
+- Model Evaluation
 
 ---
 
